@@ -1,7 +1,7 @@
 ---
 title: 适合小项目使用的组件-Guava
 date: 2026-11-06 10:00:00 +0800
-categories: [后端]
+categories: [常用类库]
 tags: [Java, 组件]
 description: 介绍 Guava 的本地缓存、EventBus、并发回调和布隆过滤器在实际项目中的用法。
 comments: true
